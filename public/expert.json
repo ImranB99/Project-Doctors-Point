@@ -1,0 +1,98 @@
+[
+  {
+    "id": 3,
+    "name": "Dr. Laura Nguyen",
+    "degrees": "MBBS, MS (Gynae & Obs), FCPS",
+    "specialty": "Gynecologist",
+    "gender": "Female",
+    "email": "laura.nguyen@childhealth.com",
+    "phone": "+1-415-555-0198",
+    "address": {
+      "street": "789 Happy Kids Way",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94103"
+    },
+    "available_days": ["Monday", "Tuesday", "Thursday"],
+    "available_time": "08:00 AM - 02:00 PM",
+    "fee": 100,
+    "currency": "USD",
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "experience": "10 years",
+    "registration_no": "CA-20150789",
+    "current_hospital": "UCSF Benioff Children's Hospital"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Michael Lee",
+    "degrees": "MBBS, MD (Cardiology), FRCP",
+    "specialty": "Cardiologist",
+    "gender": "Male",
+    "email": "michael.lee@cancercenter.com",
+    "phone": "+1-213-555-0333",
+    "address": {
+      "street": "303 Hope Blvd",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90001"
+    },
+    "available_days": ["Tuesday", "Thursday"],
+    "available_time": "08:00 AM - 01:00 PM",
+    "fee": 220,
+    "currency": "USD",
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1612531386530-97286d97c2d2?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjB8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "experience": "13 years",
+    "registration_no": "CA-20091234",
+    "current_hospital": "Cedars-Sinai Medical Center"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Olivia Parker",
+    "degrees": "MBBS, MD (Psychiatry), DPM",
+    "specialty": "Psychiatrist",
+    "gender": "Female",
+    "email": "olivia.parker@mindclinic.com",
+    "phone": "+1-214-555-0777",
+    "address": {
+      "street": "404 Wellness Way",
+      "city": "Dallas",
+      "state": "TX",
+      "zip": "75201"
+    },
+    "available_days": ["Monday", "Wednesday"],
+    "available_time": "10:00 AM - 04:00 PM",
+    "fee": 140,
+    "currency": "USD",
+    "rating": 4.6,
+    "image": "https://plus.unsplash.com/premium_photo-1681967035389-84aabd80cb1e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjV8fGRvY3RvcnxlbnwwfHwwfHx8MA%3D%3D",
+    "experience": "8 years",
+    "registration_no": "TX-20161045",
+    "current_hospital": "UT Southwestern Medical Center"
+  },
+  {
+    "id": 12,
+    "name": "Dr. Ethan Green",
+    "degrees": "MBBS, MD (Neurology), FRCPS",
+    "specialty": "Neurologist",
+    "gender": "Male",
+    "email": "ethan.green@familyhealth.com",
+    "phone": "+1-602-555-0777",
+    "address": {
+      "street": "909 Family Health St",
+      "city": "Phoenix",
+      "state": "AZ",
+      "zip": "85001"
+    },
+    "available_days": ["Monday", "Wednesday", "Friday"],
+    "available_time": "08:00 AM - 02:00 PM",
+    "fee": 90,
+    "currency": "USD",
+    "rating": 4.2,
+    "image": "https://t4.ftcdn.net/jpg/02/60/04/09/360_F_260040900_oO6YW1sHTnKxby4GcjCvtypUCWjnQRg5.jpg",
+    "experience": "6 years",
+    "registration_no": "AZ-20170345",
+    "current_hospital": "Banner – University Medical Center Phoenix"
+  }
+]
